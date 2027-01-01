@@ -50,7 +50,7 @@ button { background:none; border:none; padding:0 }
 .kicker { display:flex; align-items:center; gap:14px }
 .kicker::before { content:""; height:2px; width:34px; background:currentColor }
 .intro .kicker { color:var(--salmon) }
-.intro h1 { margin:22px 0 12px; font-size:clamp(4.3rem,7.2vw,6.8rem); line-height:1; letter-spacing:-.055em }
+.intro h1 { margin:22px 0 12px; font-size:clamp(3.5rem,5.4vw,5rem); line-height:1; letter-spacing:-.055em }
 .statement { color:#fff1eb; font:italic clamp(1.35rem,1.9vw,1.78rem)/1.36 var(--serif) }
 .role { margin-top:28px; color:#e0e5e7; font-size:clamp(.93rem,1.28vw,1.1rem) }
 .university { margin-top:0; color:#c4cdd2; font-size:clamp(.91rem,1.23vw,1.07rem) }
@@ -147,7 +147,7 @@ html[lang=ko] .archive h1 { font:650 clamp(2.15rem,4.8vw,4.35rem)/1.28 sans-seri
   .intro { width:100%; padding:clamp(200px,54vw,300px) 0 42px }
   .hero img { height:clamp(280px,78vw,420px); width:100%; inset:0; object-position:65% 22%; mask-image:linear-gradient(black 42%,transparent 99%) }
   .hero::before { background:linear-gradient(90deg,#10171d88,transparent 75%) }
-  .intro h1 { font-size:clamp(3rem,12vw,4.7rem); margin:14px 0 8px }
+  .intro h1 { font-size:clamp(2.5rem,10vw,3.5rem); margin:14px 0 8px }
   .statement { font-size:clamp(1rem,4.1vw,1.5rem) }
   .role { margin-top:20px }
   .kicker { font-size:.68rem; letter-spacing:.09em }
