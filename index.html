@@ -1,176 +1,201 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Hee-Kap Ahn" />
-    <meta name="author" content="" />
-    <title>Hee-Kap Ahn</title>
-    <link rel="icon" type="image/x-icon" href="assets/algo-icon.png" />
-    <!-- Custom Google font-->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-    <!-- Bootstrap icons-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="css/styles.css" rel="stylesheet" />
-  </head>
-  <body class="d-flex flex-column h-100">
-    <!-- Translate to Korean (redirect) -->
-
-    <main class="flex-shrink-0">
-      <!-- Navigation-->
-      <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
-        <div class="container px-5">
-          <a class="navbar-brand" href="index.html"><span class="text-dark">Hee-Kap Ahn</span></a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-              <li class="nav-item"><a class="nav-link" href="cv-2026.pdf">Resume</a></li>
-	      <li class="nav-item"><a class="nav-link" href="topics.html">Research</a></li>
-	      <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
-              <li class="nav-item"><a class="nav-link" href="https://algo.postech.ac.kr/?page_id=1262">Projects</a></li>
-            </ul>
-          </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hee-Kap Ahn | Computer Science &amp; AI at POSTECH</title>
+  <meta name="description" content="Professor of Computer Science and Engineering at POSTECH. Research on algorithms, computational geometry, optimization and AI. Publications, talks and teaching.">
+  <meta name="author" content="Hee-Kap Ahn">
+  <meta property="og:title" content="Hee-Kap Ahn | Computer Science &amp; AI at POSTECH">
+  <meta property="og:description" content="Professor of Computer Science and Engineering at POSTECH. Research on algorithms, computational geometry, optimization and AI. Publications, talks and teaching.">
+  <meta property="og:image" content="https://heekap.github.io/assets/heekap-speaking.png">
+  <link rel="icon" href="assets/algo-icon.png">
+  <link rel="stylesheet" href="css/academic.css">
+</head>
+<body id="top" class="profile">
+  <a href="#main" class="skip"><span class="local" lang="en">Skip to content</span><span class="local" lang="ko">본문 바로가기</span></a>
+  <header class="mast">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="index.html">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M4 29 10 9 26 4 36 20 27 35 4 29 20 21 10 9M26 4 20 21 27 35M20 21 36 20" stroke="currentColor" stroke-width="1.4"/>
+          <g fill="currentColor"><circle cx="4" cy="29" r="2.5"/><circle cx="10" cy="9" r="2.6"/><circle cx="26" cy="4" r="2.5"/><circle cx="36" cy="20" r="2.5"/><circle cx="27" cy="35" r="2.5"/></g>
+          <circle cx="20" cy="21" r="4" fill="#ff967d"/>
+        </svg>Hee-Kap Ahn
+      </a>
+      <button hidden id="profile-lang" lang="ko">한국어</button>
+      <button hidden id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <div id="navlinks">
+        <a href="index.html" aria-current="page"><span class="local" lang="en">Home</span><span class="local" lang="ko">홈</span></a>
+        <a href="topics.html"><span class="local" lang="en">Research</span><span class="local" lang="ko">연구</span></a>
+        <a href="publications.html"><span class="local" lang="en">Publications</span><span class="local" lang="ko">논문</span></a>
+        <a href="talks.html"><span class="local" lang="en">Talks</span><span class="local" lang="ko">강연</span></a>
+        <a href="https://algo.postech.ac.kr/?page_id=1262"><span class="local" lang="en">Projects</span><span class="local" lang="ko">연구 과제</span></a>
+        <a href="cv-2027.pdf" class="local" lang="en" hreflang="en" type="application/pdf">CV ↗</a>
+        <a href="cv-2027-ko.pdf" class="local" lang="ko" hreflang="ko" type="application/pdf">이력서 ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <img src="assets/heekap-speaking.png" alt="Hee-Kap Ahn speaking about higher education in the age of AI" width="1280" height="853" fetchpriority="high">
+      <div class="wrap"><div class="intro">
+        <p class="kicker"><span class="local" lang="en">POSTECH &nbsp; / &nbsp; Professor &amp; Speaker</span><span class="local" lang="ko">POSTECH &nbsp; / &nbsp; 교수 · 강연자</span></p>
+        <h1 id="name"><span class="local" lang="en">Hee-Kap Ahn</span><span class="local" lang="ko">안희갑</span></h1>
+        <p class="statement"><span class="local" lang="en">Algorithms, computational geometry and AI</span><span class="local" lang="ko">알고리즘, 계산기하학, 인공지능</span></p>
+        <p class="role"><span class="local" lang="en">Professor of <a href="https://cse.postech.ac.kr/">Computer Science and Engineering</a><br>Head of the <a href="https://ai.postech.ac.kr/">Graduate School of Artificial Intelligence</a><br>Principal Investigator, <a href="https://ai.postech.ac.kr/news/view/id/937">AI-Native University Project</a></span><span class="local" lang="ko"><a href="https://cse.postech.ac.kr/">컴퓨터공학과</a> 교수<br><a href="https://ai.postech.ac.kr/">인공지능대학원</a> 원장<br><a href="https://ai.postech.ac.kr/news/view/id/937">AI중심대학 사업</a> 책임자</span></p>
+        <p class="university"><a href="https://www.postech.ac.kr/"><span class="local" lang="en">Pohang University of Science and Technology</span><span class="local" lang="ko">포항공과대학교</span></a></p>
+        <div class="actions">
+          <a class="button" href="#research"><span class="local" lang="en">Research &amp; papers</span><span class="local" lang="ko">연구와 논문</span> <span aria-hidden="true">↓</span></a>
+          <a class="outline button" href="talks.html"><span class="local" lang="en">Talks &amp; lectures</span><span class="local" lang="ko">강연과 강의</span> <span aria-hidden="true">↗</span></a>
         </div>
-      </nav>
-      
-      <!-- Header-->
-      <header class="py-5">
-	<div class="col-xxl-12">
-	  <div class="row align-items-center g-4">
-	    <!-- Left: photo -->
-	    <div class="col-md-5 col-lg-4">
-	      <div class="d-flex justify-content-center">
-		<img class="profile-img" src="assets/heekap.png" alt="Hee-Kap Ahn" style="max-width: 240px; width: 100%; height: auto;"/>
-	      </div>
-	    </div>
-
-	    <!-- Right: paragraph (move here) -->
-	    <div class="col-md-7 col-lg-8">
-	      <div class="profile-text ps-3 ps-sm-4 ps-md-0">
-		<div class="text-start">
-		  <div class="fs-3 fw-light text-muted">Hee-Kap Ahn</div>
-		  <p class="text-muted mb-3">
-		    Chair of the AI Committee <br>
-		    Head and Professor of the <a href="http://ai.postech.ac.kr">Graduate School of Artificial Intelligence</a> <br>
-		    Professor of the <a href="https://cse.postech.ac.kr">Department of Computer Science and Engineering</a> <br>
-		    <a href="https://www.postech.ac.kr">Pohang University of Science and Technology (POSTECH)</a><br><br>
-		    Director of the <a href="https://algo.postech.ac.kr">Algorithms Laboratory</a> / <a href="https://developeracademy.postech.ac.kr/">Apple Developer Academy</a> / <a href="https://accelerator.postech.ac.kr/">Apple Manufacturing R&amp;D Accelerator</a>
-		  </p>	      
-		  <p class="text-muted">Building 2, Room 233
-		    77 Cheongam-Ro,
-		    Nam-Gu, Pohang, Gyeongbuk,
-		    Republic of Korea, ZIP: 37673<br>
-		    <img src="assets/email_16x16.png" align="center" alt="email"> heekap@postech.ac.kr &ensp;
-		    <img src="assets/phone_16x16.png" align="center" alt="phone"> +82 54 279 2387 &ensp; <img src="assets/fax_16x16.png" align="center" alt="fax"> +82 54 279 2299 &ensp;
-		    <img src="assets/orcid_16x16.png" align="center" alt="orcid"><a href="https://orcid.org/0000-0001-7177-1679"> orcid.org/0000-0001-7177-1679</a></p>
-		</div>
-	      </div>
-	    </div>
-	  </div>
-	</div>	    
-      </header>
-
-	    
-      <!-- About Section-->
-      <section class="bg-light py-5">
-        <div class="container ps-2 pe-5">
-          <div class="row gx-5 justify-content-center">
-            <div class="col-xxl-8">      
-	      
-	      <!-- Research Interests -->
-	      <h4 class="display-8"><span class="text-dark">Research Interests</span></h4>
-	      <p class="lead fw-light mb-4">
-		<div class="w3-cell w3-mobile">
-		  Algorithms and Data Structures /
-		  AI Algorithms and Machine Learning / Optimization /
-		  Computational Geometry / Quantum Algorithms / Graph Drawing and Geometric Graphs<br><br>
-		  <strong>Recent works</strong> include<br> 
-		  <p style="margin-left: 2em">point location / geodesic convex hulls / Voronoi diagrams in dynamic polygonal environments / shape matching and shape approximation / fast algorithms for nearest neighbor search in high dimensions</p>
-		  <strong>Publications</strong> - <a href="publications.html">Journal articles </a> / <a href="publications.html#id4"> Refereed conference proceedings </a> / <a href="https://dblp.org/pid/65/358.html"> dblp </a><br><br>
-		  <strong>Current students</strong><br>
-		  <p style="margin-left: 2em"> <strong> Ph.D. students </strong> - Chaeyoon Chung, Jaegun Lee, Mook Kwon Jung, Minju Song, Seokyun Kang, Hyojeong An, Jeongwon Moon, Jueun Seo, Chaemin Hong <br>
-		    <b> Master's students </b> - Youjung Bae </p>
-		  <strong>Students advised so far</strong> <br>
-		  <p style="margin-left: 2em"><b> Ph.D. students </b> - Wanbin Son, Hyesun Lee, Sang-Sub Kim, Jinwoo Park, Sanghoon Lee, Taesung Lee, Dongwoo Park, Yoonho Hwang, Hyunsuk Cho, Eunjin Oh, Sang Duk Yoon, Jinyoung Yeo, Sunghwan Kim, Mincheol Kim, Jongmin Choi, Seungjun Lee, Taehoon Ahn, Jaehoon Chung, Hwi Kim, Taekang Eom, Byeonguk Kang <br> <b> Master's students </b> - Wanbin Son, Sang-Sub Kim, BingBing Zhuang, Min-Gyu Kim, Seungjoon Lee, Hwi Kim, Byeonguk Kim, Dahye Jeong, Chanyang Seo, Jiwoo Park, Geunho Kim, Seongmin Kwon</p>
-		  <strong>Former Colleagues (PostDoc.)</strong> - Dr. Iris Reinbacher, Dr. Sang Won Bae, Dr. Hyo-Sil Kim
-		</div>
-	      </p><br>
-	      
-		      
-	      <h4 class="display-8"><span class="text-dark">Academic Activities</span></h4>
-	      <p class="lead fw-light mb-4">
-		<div class="w3-cell w3-mobile" align="left">
-		  <strong>Advisory Committees:</strong> <a href="https://www.kurims.kyoto-u.ac.jp/isaac/ISAAC.html"> ISAAC (International Symposium on Algorithms and Computation) </a><br>
-		  <strong>Program Committee Co-Chairs:</strong>
-		  <p style="margin-left: 2em">
-		    <a href="https://cgweek26.computational-geometry.org/"> SoCG 2026 (42nd International Symposium on Computational Geometry)</a>, New Brunswick, NJ, USA <br>
-	  	    <a href="https://tcs.inf.kyushu-u.ac.jp/isaac2021/">ISAAC 2021 (32nd International Symposium on Algorithms and Computation)</a>, Fukuoka, Japan <br>
-		    <a href="https://algo.postech.ac.kr/workshops/isaac2014/">ISAAC 2014 (25th International Symposium on Algorithms and Computation)</a>, Jeonju, Korea	  </p>
-		  <strong>Program Committees</strong>: recently,
-		  <p style="margin-left: 2em"> 
-		    <a href="https://algo-conference.org/2025/"> ESA'25 </a>
-		    / <a href="https://cccg-wads-2025.eecs.yorku.ca/CCCG%202025.html"> CCCG'25 </a>
-		    / <a href="http://socg24.athenarc.gr/index.html"> SoCG'24 </a>
-		    / <a href="https://tamc2024.comp.polyu.edu.hk/"> TAMC'24 </a>
-		    / <a href="https://tcs.inf.kyushu-u.ac.jp/isaac2021/"> ISAAC'21 </a>
-		    / <a href="https://www.eurocg2019.uu.nl/"> EuroCG'19 </a>
-		    / <a href="https://eecs.engineering.oregonstate.edu/socg19/"> SoCG'19 </a></p>
-		  <strong>Editorial board member:</strong> currently,
-		  <p style="margin-left: 2em">
-		    <a href="https://www.sciencedirect.com/journal/computational-geometry"> Computational Geometry: Theory and Applications (CGTA)</a> - Co-Editor-in-Chief <br>
-		    <a href="https://link.springer.com/journal/453"> Algorithmica</a> - Guest editor for the special issue of ISAAC 2021<br>
-		    <a href="https://www.ipsj.or.jp/english/jip/index.html"> Journal of Information Processing (JIP) </a><br>
-		    <a href="https://www.is.tohoku.ac.jp/publication/IIS.html"> Interdisciplinary Information Sciences (IIS) </a></p>
-		  Board member of <a href="http://www.aa-ac.org">  AAAC - Asian Association for Algorithms and Computation</a><br>
-		  General secretary of <a href="https://algo.postech.ac.kr/workshops/kwcg23">  KWCG- Korean Workshop on Computational Geometry</a>  (<a href="https://algo.postech.ac.kr/workshops/kwcg25"> KWCG 2025 </a>) <br>
-		  Organizer of <a href="https://algo.postech.ac.kr/workshops/fwac18">  FWAC - Fall Workshop on Algorithms and Computation</a> (<a href="https://algo.postech.ac.kr/workshops/fwac18/">2018</a> / <a href="https://algo.postech.ac.kr/workshops/fwac16/">2016</a>)<br>
-		  Member of <a href="https://cm2la.com"> CM2LA - Center for Mathematical Machine Learning and its Applications</a>
-		</div>
-	      </div>
-	    </div>
-	  </div>
-	</div>
+      </div></div>
+    </section>
+    <div class="wrap split overview">
+      <section id="research">
+        <h2><span class="local" lang="en">Research</span><span class="local" lang="ko">연구</span></h2>
+        <p><span class="local" lang="en">I design algorithms and data structures for problems in computational geometry, from finding shortest paths around obstacles to placing watchtowers on uneven terrain.</span><span class="local" lang="ko">장애물을 피해 최단 경로를 찾거나 굴곡진 지형에 감시탑을 배치하는 문제를 연구합니다. 이런 계산기하학 문제를 효율적으로 풀기 위한 알고리즘과 자료구조를 설계합니다.</span></p>
+        <ul class="featured">
+          <li><a href="https://doi.org/10.1016/j.comgeo.2025.102210"><span>Computational Geometry &nbsp; / &nbsp; 2026</span>Guarding Points on a Terrain by Watchtowers</a></li>
+          <li><a href="https://doi.org/10.1016/j.comgeo.2025.102185"><span>Computational Geometry &nbsp; / &nbsp; 2025</span>Parallel Line Centers with Guaranteed Separation</a></li>
+          <li><a href="https://doi.org/10.1007/s00453-022-01094-9"><span>Algorithmica &nbsp; / &nbsp; 2023</span>Farthest-Point Voronoi Diagrams in the Presence of Rectangular Obstacles</a></li>
+        </ul>
+        <a class="more" href="publications.html"><span class="local" lang="en">All publications →</span><span class="local" lang="ko">전체 논문 보기 →</span></a>
       </section>
-
-      <section class="bg-white py-5">
-	<div class="container ps-2 pe-4">
-	  <div class="row gx-5 justify-content-center">
-	    <div class="col-xxl-8">
-              <div class="d-flex justify-content-center fs-2 gap-4">
-		<a class="text-gradient" href="https://algo.postech.ac.kr">
-		  <img src="assets/font-logo-small.png" alt="ALGO Lab" style="max-width: 100px; min-width: 40px; width: 100%; height: auto;" /></a>
-		<a class="text-gradient" href="https://ai.postech.ac.kr">
-		  <img src="assets/gsai_logo.png" alt="GSAI" style="max-width: 65px; min-width: 40px; width: 100%; height: auto;" /></a>
-		<a class="text-gradient" href="https://cse.postech.ac.kr">
-		  <img src="assets/cse_logo.jpg" alt="CSE" style="max-width: 67px; min-width: 40px; width: 100%; height: auto;" /></a>
-		<a class="text-gradient" href="https://www.postech.ac.kr">
-		  <img src="assets/postech40_logo.png" alt="POSTECH" style="max-width: 80px; min-width: 40px; width: 100%; height: auto;" /></a>
-		<a class="text-gradient" href="https://developeracademy.postech.ac.kr">
-		  <img src="assets/appledeveloperacademy.png" alt="Apple Developer Academy" style="max-width: 180px; min-width: 100px; width: 100%; height: auto;" /></a>
-<!--                <a class="text-gradient" href="https://www.facebook.com/heekap.ahn"><i class="bi bi-facebook"></i></a>
-                <a class="text-gradient" href="https://www.linkedin.com/in/hee-kap-ahn-ba668229a/"><i class="bi bi-linkedin"></i></a>
-                <a class="text-gradient" href="https://github.com/heekap"><i class="bi bi-github"></i></a> -->
-	      </div>
-	    </div>
-	  </div>
-	</div>
+      <section id="speaking">
+        <h2><span class="local" lang="en">Speaking</span><span class="local" lang="ko">강연</span></h2>
+        <p><span class="local" lang="en">My talks range from the geometry of graphs to how algorithms guide decisions in classrooms, factories and power grids.</span><span class="local" lang="ko">그래프의 기하학적 성질부터 학교와 공장, 전력망에서 알고리즘이 의사결정을 어떻게 돕는지까지 다양한 주제로 강연합니다.</span></p>
+        <ul class="featured">
+          <li><a href="talks.html#talk-2026-1119"><span><span class="local" lang="en">Nov 2026</span><span class="local" lang="ko">2026년 11월</span> &nbsp; / &nbsp; POSTECH AI:Q</span><span class="local" lang="en">From a Knowledge Hub to a Hyperconnected Ecosystem</span><span class="local" lang="ko">지식 거점을 넘어 초연결 생태계로</span></a></li>
+          <li><a href="talks.html#talk-2026-0917"><span><span class="local" lang="en">Sep 2026</span><span class="local" lang="ko">2026년 9월</span> &nbsp; / &nbsp; KIAS</span><span class="local" lang="en">Diameter and Length of Metric Graphs</span><span class="local" lang="ko">거리 그래프의 지름과 길이</span></a></li>
+          <li><a href="talks.html#talk-2026-0423"><span><span class="local" lang="en">Apr 2026</span><span class="local" lang="ko">2026년 4월</span> &nbsp; / &nbsp; NYCU Theory Day</span><span class="local" lang="en">Voronoi Diagrams in the Presence of Obstacles</span><span class="local" lang="ko">장애물이 있는 공간에서의 보로노이 다이어그램</span></a></li>
+        </ul>
+        <a class="more" href="talks.html"><span class="local" lang="en">All talks &amp; lectures →</span><span class="local" lang="ko">전체 강연과 강의 보기 →</span></a>
       </section>
-    </main>
-        <!-- Footer-->
-    <footer class="bg-white py-4 mt-auto">
-      <div class="container ps-2 pe-5"">
-        <div class="row align-items-center justify-content-between flex-column flex-sm-row">
-          <div class="col-auto"><div class="small m-0">Copyright &copy; heekap.github.io 2026</div></div>
+    </div>
+    <section class="tint">
+      <div class="wrap split">
+        <div>
+          <h2><span class="local" lang="en">At POSTECH</span><span class="local" lang="ko">포스텍에서 하는 일</span></h2>
+          <p><span class="local" lang="en">I direct the <a href="https://algo.postech.ac.kr/">Algorithms Laboratory</a> and co-chair the university’s AI Committee with the president. I also direct the <a href="https://developeracademy.postech.ac.kr/">Apple Developer Academy</a> and the <a href="https://accelerator.postech.ac.kr/">Apple Manufacturing R&amp;D Accelerator</a>.</span><span class="local" lang="ko"><a href="https://algo.postech.ac.kr/">알고리즘 연구실</a>을 이끌며 총장과 함께 AI위원회 공동위원장을 맡고 있습니다. <a href="https://developeracademy.postech.ac.kr/">Apple Developer Academy</a>와 <a href="https://accelerator.postech.ac.kr/">Apple Manufacturing R&amp;D Accelerator</a>의 센터장도 맡고 있습니다.</span></p>
+          <p><span class="local" lang="en">I serve as co-editor-in-chief of <a href="https://www.sciencedirect.com/journal/computational-geometry"><em>Computational Geometry: Theory and Applications</em></a>.</span><span class="local" lang="ko">국제 학술지 <a href="https://www.sciencedirect.com/journal/computational-geometry"><em>Computational Geometry: Theory and Applications</em></a>의 공동 편집장으로 활동합니다.</span></p>
+        </div>
+        <div>
+          <h2><span class="local" lang="en">Research interests</span><span class="local" lang="ko">연구 관심 분야</span></h2>
+          <p><span class="local" lang="en">Point location, geodesic convex hulls, Voronoi diagrams in dynamic polygonal environments, shape matching and approximation, high-dimensional nearest-neighbor search, machine learning, optimization, quantum algorithms, graph drawing and geometric graphs.</span><span class="local" lang="ko">점 위치 탐색, 측지 볼록 껍질, 동적으로 변하는 다각형 영역에서의 보로노이 다이어그램, 형상 정합과 근사, 고차원 최근접 이웃 탐색, 기계학습, 최적화, 양자 알고리즘, 그래프 그리기와 기하 그래프.</span></p>
+          <a class="more" href="topics.html"><span class="local" lang="en">Research topics →</span><span class="local" lang="ko">연구 주제 보기 →</span></a>
         </div>
       </div>
-    </footer>
-    <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
-  </body>
+    </section>
+    <div class="wrap split bibliography">
+        <h2><span class="local" lang="en">Publications</span><span class="local" lang="ko">논문</span></h2>
+        <div>
+          <ul class="plain">
+            <li><a href="publications.html"><span class="local" lang="en">Journal articles →</span><span class="local" lang="ko">학술지 논문 →</span></a></li>
+            <li><a href="publications.html#id4"><span class="local" lang="en">Refereed conference proceedings →</span><span class="local" lang="ko">심사 학술대회 논문 →</span></a></li>
+            <li><a href="https://dblp.org/pid/65/358.html"><span class="local" lang="en">dblp bibliography ↗</span><span class="local" lang="ko">dblp 논문 목록 ↗</span></a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="wrap details">
+      <section><h2><span class="local" lang="en">Academic activities</span><span class="local" lang="ko">학술 활동</span></h2>
+        <details open><summary><span class="local" lang="en">Conference leadership</span><span class="local" lang="ko">학술대회 운영</span></summary>
+          <p><span class="local" lang="en"><a href="https://www.kurims.kyoto-u.ac.jp/isaac/ISAAC.html">ISAAC</a> Advisory Committee member since 2019</span><span class="local" lang="ko"><a href="https://www.kurims.kyoto-u.ac.jp/isaac/ISAAC.html">ISAAC</a> 자문위원 (2019년부터)</span></p>
+          <p><span class="local" lang="en"><a href="https://cgweek26.computational-geometry.org/">SoCG 2026</a> · Program co-chair for the theory track and proceedings co-editor, New Brunswick, USA</span><span class="local" lang="ko"><a href="https://cgweek26.computational-geometry.org/">SoCG 2026</a> · 이론 분야 프로그램 공동위원장 및 논문집 공동 편집자, 미국 뉴브런즈윅</span></p>
+          <p><span class="local" lang="en">Program co-chair, <a href="https://tcs.inf.kyushu-u.ac.jp/isaac2021/">ISAAC 2021</a> · <a href="https://algo.postech.ac.kr/workshops/isaac2014/committees.html">ISAAC 2014</a></span><span class="local" lang="ko"><a href="https://tcs.inf.kyushu-u.ac.jp/isaac2021/">ISAAC 2021</a> · <a href="https://algo.postech.ac.kr/workshops/isaac2014/committees.html">ISAAC 2014</a> 프로그램 공동위원장</span></p>
+        </details>
+        <details><summary><span class="local" lang="en">Program committees</span><span class="local" lang="ko">프로그램 위원 활동</span></summary>
+          <p><strong>2027</strong> &nbsp; <a href="https://caldam2027.lnmiit.ac.in/commitees">CALDAM</a> · <abbr title="Canadian Conference on Computational Geometry">CCCG</abbr></p>
+          <p><strong>2026</strong> &nbsp; <a href="https://math.ouc.edu.cn/aaac2026/">AAAC</a> · <a href="https://sites.google.com/view/cccg-2026/committees">CCCG</a></p>
+          <p><strong>2025</strong> &nbsp; <a href="https://algo-conference.org/2025/esa/">ESA Track A</a> · <a href="https://conference.cs.cityu.edu.hk/aaac2025/">AAAC</a> · <a href="https://cccg-wads-2025.eecs.yorku.ca/Program%20Committee_1.html">CCCG</a></p>
+          <p><strong>2024</strong> &nbsp; <a href="https://www.computational-geometry.org/cg-week/socg/">SoCG</a> · <a href="https://tamc2024.comp.polyu.edu.hk/committee/">TAMC</a></p>
+          <p><strong>2019</strong> &nbsp; <a href="https://www.computational-geometry.org/cg-week/socg/">SoCG</a> · <a href="https://www.eurocg2019.uu.nl/organisers">EuroCG</a></p>
+          <p><strong>2010 · 2014</strong> &nbsp; <a href="https://www.computational-geometry.org/cg-week/socg/">SoCG</a></p>
+        </details>
+        <details><summary><span class="local" lang="en">Editorial roles</span><span class="local" lang="ko">학술지 편집 활동</span></summary>
+          <p><span class="local" lang="en">Co-editor-in-chief of <a href="https://www.sciencedirect.com/journal/computational-geometry"><em>Computational Geometry: Theory and Applications</em></a> since 2020</span><span class="local" lang="ko"><a href="https://www.sciencedirect.com/journal/computational-geometry"><em>Computational Geometry: Theory and Applications</em></a> 공동 편집장 (2020년부터)</span></p>
+          <p><span class="local" lang="en">Editorial board member, <a href="https://iis.is.tohoku.ac.jp/about-the-journal">Interdisciplinary Information Sciences</a> since 2013</span><span class="local" lang="ko"><a href="https://iis.is.tohoku.ac.jp/about-the-journal">Interdisciplinary Information Sciences</a> 편집위원 (2013년부터)</span></p>
+          <p><span class="local" lang="en">Guest editor, Algorithmica (<a href="https://doi.org/10.1007/s00453-023-01134-y">ISAAC 2021</a>, <a href="https://doi.org/10.1007/s00453-016-0232-x">ISAAC 2014</a>), <a href="https://doi.org/10.1142/S0218195914020026">IJCGA (ISAAC 2013)</a></span><span class="local" lang="ko">특별호 객원 편집위원 · Algorithmica (<a href="https://doi.org/10.1007/s00453-023-01134-y">ISAAC 2021</a>, <a href="https://doi.org/10.1007/s00453-016-0232-x">ISAAC 2014</a>), <a href="https://doi.org/10.1142/S0218195914020026">IJCGA (ISAAC 2013)</a></span></p>
+          <p><span class="local" lang="en">Former editorial appointments<br><a href="https://www.ipsj.or.jp/english/organization/committee/committee/2016/Committee_of_IPSJ_Journal.html">Journal of Information Processing</a> (2012–2018), Journal of Discrete Algorithms (2015–2018), Journal of Information Science and Engineering (2011–2017), Journal of Computational Geometry</span><span class="local" lang="ko">이전 편집위원 활동<br><a href="https://www.ipsj.or.jp/english/organization/committee/committee/2016/Committee_of_IPSJ_Journal.html">Journal of Information Processing</a> (2012–2018), Journal of Discrete Algorithms (2015–2018), Journal of Information Science and Engineering (2011–2017), Journal of Computational Geometry</span></p>
+        </details>
+        <details><summary><span class="local" lang="en">Professional service</span><span class="local" lang="ko">학회와 워크숍 활동</span></summary>
+          <p><span class="local" lang="en">Board member, <a href="https://asia-algo-comp.org/board.html">Asian Association for Algorithms and Computation</a> since 2007</span><span class="local" lang="ko"><a href="https://asia-algo-comp.org/board.html">Asian Association for Algorithms and Computation</a> 이사 (2007년부터)</span></p>
+          <p><span class="local" lang="en">Co-organizer, Korean Workshop on Computational Geometry<br>KWCG · <a href="https://informatik.rub.de/algo/kwcg2026/">2026</a> · <a href="https://algo.postech.ac.kr/workshops/kwcg25/">2025</a> · <a href="https://algo.postech.ac.kr/workshops/kwcg23/">2023</a></span><span class="local" lang="ko">한국 계산기하학 워크숍 공동 조직<br>KWCG · <a href="https://informatik.rub.de/algo/kwcg2026/">2026</a> · <a href="https://algo.postech.ac.kr/workshops/kwcg25/">2025</a> · <a href="https://algo.postech.ac.kr/workshops/kwcg23/">2023</a></span></p>
+          <p><span class="local" lang="en">Organizer, Fall Workshop on Algorithms and Computation<br>FWAC · <a href="https://algo.postech.ac.kr/workshops/fwac18/">2018</a> · <a href="https://algo.postech.ac.kr/workshops/fwac16/">2016</a></span><span class="local" lang="ko">알고리즘 및 계산 가을 워크숍 조직<br>FWAC · <a href="https://algo.postech.ac.kr/workshops/fwac18/">2018</a> · <a href="https://algo.postech.ac.kr/workshops/fwac16/">2016</a></span></p>
+          <p><span class="local" lang="en">Co-organizer, <a href="https://shonan.nii.ac.jp/seminars/106/">NII Shonan Meeting on Geometric Graphs (2017)</a></span><span class="local" lang="ko"><a href="https://shonan.nii.ac.jp/seminars/106/">NII Shonan Meeting on Geometric Graphs (2017)</a> 공동 조직</span></p>
+          <p><span class="local" lang="en">KIISE committee for the International Olympiad in Informatics (2013–2016, since 2018)</span><span class="local" lang="ko">한국정보과학회 국제정보올림피아드 위원 (2013–2016년, 2018년부터)</span></p>
+        </details>
+        <details open><summary><span class="local" lang="en">Research and education initiatives</span><span class="local" lang="ko">연구·교육 사업</span></summary>
+          <p><span class="local" lang="en">Principal Investigator, POSTECH <a href="https://ai.postech.ac.kr/news/view/id/937">AI-Native University Project</a> (2026–2033)</span><span class="local" lang="ko">포스텍 <a href="https://ai.postech.ac.kr/news/view/id/937">AI중심대학 사업</a> 책임자 (2026–2033년)</span></p>
+          <p><span class="local" lang="en">Principal Investigator for Geometry-Based Machine Learning, <a href="https://www.cm2la.com/members">CM2LA</a> (Group 2)</span><span class="local" lang="ko"><a href="https://www.cm2la.com/members">CM2LA</a> 2그룹 기하 기반 기계학습 연구책임자</span></p>
+        </details>
+      </section>
+      <section><h2><span class="local" lang="en">Students &amp; colleagues</span><span class="local" lang="ko">학생과 동료 연구자</span></h2>
+        <details open><summary><span class="local" lang="en">Current students</span><span class="local" lang="ko">재학생</span></summary>
+          <p><strong><span class="local" lang="en">Ph.D.</span><span class="local" lang="ko">박사</span></strong><br>Chaeyoon Chung, Jaegun Lee, Mook Kwon Jung, Minju Song, Seokyun Kang, Hyojeong An, Jeongwon Moon, Jueun Seo, Chaemin Hong</p>
+          <p><strong><span class="local" lang="en">Master’s</span><span class="local" lang="ko">석사</span></strong><br>Youjung Bae</p>
+        </details>
+        <details><summary><span class="local" lang="en">Former students</span><span class="local" lang="ko">졸업생</span></summary>
+          <p><strong><span class="local" lang="en">Ph.D.</span><span class="local" lang="ko">박사</span></strong><br>Wanbin Son, Hyesun Lee, Sang-Sub Kim, Jinwoo Park, Sanghoon Lee, Taesung Lee, Dongwoo Park, Yoonho Hwang, Hyunsuk Cho, Eunjin Oh, Sang Duk Yoon, Jinyoung Yeo, Sunghwan Kim, Mincheol Kim, Jongmin Choi, Seungjun Lee, Taehoon Ahn, Jaehoon Chung, Hwi Kim, Taekang Eom, Byeonguk Kang</p>
+          <p><strong><span class="local" lang="en">Master’s</span><span class="local" lang="ko">석사</span></strong><br>Wanbin Son, Sang-Sub Kim, BingBing Zhuang, Min-Gyu Kim, Seungjoon Lee, Hwi Kim, Byeonguk Kim, Dahye Jeong, Chanyang Seo, Jiwoo Park, Geunho Kim, Seongmin Kwon</p>
+        </details>
+        <details><summary><span class="local" lang="en">Former postdoctoral researchers</span><span class="local" lang="ko">박사후연구원 출신</span></summary>
+          <p>Dr. Iris Reinbacher, Dr. Sang Won Bae, Dr. Hyo-Sil Kim</p>
+        </details>
+      </section>
+    </div>
+    <section class="tint" id="contact">
+      <div class="wrap split">
+        <div><h2><span class="local" lang="en">Contact</span><span class="local" lang="ko">연락처</span></h2>
+          <p><a href="mailto:heekap@postech.ac.kr">heekap@postech.ac.kr</a><br>
+          <a href="https://orcid.org/0000-0001-7177-1679">ORCID 0000-0001-7177-1679 ↗</a></p>
+        </div>
+        <address><span class="local" lang="en">Building 2, Room 233, POSTECH<br>77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673<br>Republic of Korea</span><span class="local" lang="ko">(37673) 경상북도 포항시 남구 청암로 77<br>포항공과대학교 제2공학관 233호</span><br>
+        <span class="local" lang="en">Tel </span><span class="local" lang="ko">전화 </span><a href="tel:+82542792387">+82 54 279 2387</a> &nbsp; · &nbsp; <span class="local" lang="en">Fax </span><span class="local" lang="ko">팩스 </span>+82 54 279 2299</address>
+      </div>
+    </section>
+    <div class="wrap logos">
+      <a href="https://algo.postech.ac.kr"><img loading="lazy" src="assets/font-logo-small.png" alt="ALGO Lab" width="100"></a>
+      <a href="https://ai.postech.ac.kr"><img loading="lazy" src="assets/gsai_logo.png" alt="GSAI" width="65"></a>
+      <a href="https://cse.postech.ac.kr"><img loading="lazy" src="assets/cse_logo.jpg" alt="CSE" width="67"></a>
+      <a href="https://www.postech.ac.kr"><img loading="lazy" src="assets/postech40_logo.png" alt="POSTECH" width="80"></a>
+      <a href="https://developeracademy.postech.ac.kr"><img loading="lazy" src="assets/appledeveloperacademy.png" alt="Apple Developer Academy" width="180"></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>© Hee-Kap Ahn · POSTECH</span><a href="#top"><span class="local" lang="en">Back to top ↑</span><span class="local" lang="ko">맨 위로 ↑</span></a></div></footer>
+  <script>
+    const menu = document.getElementById('menu');
+    const language = document.getElementById('profile-lang');
+    const portrait = document.querySelector('.hero img');
+    const englishAlt = portrait.alt;
+    const englishTitle = document.title;
+    let korean = false;
+    function updateMenu() {
+      const open = menu.getAttribute('aria-expanded') === 'true';
+      menu.textContent = korean ? (open ? '닫기 ×' : '메뉴') : (open ? 'Close ×' : 'Menu');
+    }
+    language.addEventListener('click', () => {
+      korean = !korean;
+      document.documentElement.lang = korean ? 'ko' : 'en';
+      language.textContent = korean ? 'English' : '한국어';
+      language.lang = korean ? 'en' : 'ko';
+      document.title = korean ? '안희갑 | 포항공과대학교 컴퓨터공학과 · 인공지능대학원' : englishTitle;
+      document.querySelector('.mast nav').setAttribute('aria-label', korean ? '주 메뉴' : 'Main');
+      portrait.alt = korean ? 'AI 시대의 대학교육을 주제로 강연하는 안희갑 교수' : englishAlt;
+      updateMenu();
+    });
+    language.hidden = menu.hidden = false;
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      menu.setAttribute('aria-expanded', String(open));
+      updateMenu();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        menu.click();
+        menu.focus();
+      }
+    });
+  </script>
+</body>
 </html>
