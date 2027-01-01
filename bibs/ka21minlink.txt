@@ -1,0 +1,7 @@
+@inproceedings{ka21minlink,
+  author = {Mincheol Kim and Hee-Kap Ahn},
+  title = {Minimum-Link Shortest Paths for Polygons amidst Rectilinear Obstacles},
+  booktitle = {33rd Canadian Conference on Computational Geometry (CCCG 2021)},
+  year = {2021},
+  pages = {200--210}
+}

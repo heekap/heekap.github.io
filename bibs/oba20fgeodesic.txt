@@ -1,0 +1,9 @@
+@article{oba20fgeodesic,
+  author = {Eunjin Oh and Luis Barba and Hee-Kap Ahn},
+  title = {The Geodesic Farthest-point Voronoi Diagram in a Simple Polygon},
+  journal = {Algorithmica},
+  year = {2020},
+  volume = {82},
+  pages = {1434--1473},
+  doi = {10.1007/s00453-019-00651-z}
+}

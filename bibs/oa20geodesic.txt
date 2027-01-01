@@ -1,0 +1,9 @@
+@article{oa20geodesic,
+  author = {Eunjin Oh and Hee-Kap Ahn},
+  title = {Voronoi Diagrams for a Moderate-Sized Point-Set in a Simple Polygon},
+  journal = {Discrete and Computational Geometry},
+  year = {2020},
+  volume = {63},
+  pages = {418--454},
+  doi = {10.1007/s00454-019-00063-4}
+}

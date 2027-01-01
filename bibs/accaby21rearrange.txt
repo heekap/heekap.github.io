@@ -1,0 +1,7 @@
+@inproceedings{accaby21rearrange,
+  author = {Taehoon Ahn and Jongmin Choi and Chaeyoon Chung and Hee-Kap Ahn and Sang Won Bae and Sang Duk Yoon},
+  title = {Rearranging a Sequence of Points onto a Line},
+  booktitle = {33rd Canadian Conference on Computational Geometry (CCCG 2021)},
+  year = {2021},
+  pages = {36--46}
+}

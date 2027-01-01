@@ -1,0 +1,9 @@
+@article{kya21shortest,
+  author = {Mincheol Kim and Sang Duk Yoon and Hee-Kap Ahn},
+  title = {Shortest Rectilinear Path Queries to Rectangles in a Rectangular Domain},
+  journal = {Computational Geometry},
+  year = {2021},
+  volume = {99},
+  pages = {101796},
+  doi = {10.1016/j.comgeo.2021.101796}
+}
