@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media Coverage | Hee-Kap Ahn</title>
+  <meta name="description" content="Interviews, broadcasts and reporting on Hee-Kap Ahn’s research, public lectures and work in education at POSTECH. 안희갑 교수 언론 보도와 인터뷰.">
+  <meta name="author" content="Hee-Kap Ahn">
+  <meta property="og:title" content="Media Coverage | Hee-Kap Ahn">
+  <meta property="og:description" content="Interviews, broadcasts and reporting on Hee-Kap Ahn’s research, public lectures and work in education at POSTECH. 안희갑 교수 언론 보도와 인터뷰.">
+  <meta property="og:image" content="https://heekap.github.io/assets/heekap-speaking.png">
+  <link rel="icon" href="assets/algo-icon.png">
+  <link rel="stylesheet" href="css/academic.css">
+  <style>
+    .archive-tabs { display:flex; gap:clamp(22px,4vw,44px); margin-top:28px; border-bottom:1px solid var(--rule) }
+    .archive-tabs a { padding:10px 0 12px; color:var(--muted); font-weight:550; text-decoration:none }
+    .archive-tabs a:hover,.archive-tabs [aria-current] { color:var(--accent); box-shadow:inset 0 -3px var(--accent) }
+    .archive-tabs [aria-current] { font-weight:700 }
+    .archive-tabs + .filters { margin-top:22px }
+    @media(max-width:400px) { .archive-tabs { font-size:.92rem } }
+    @media print { .archive-tabs,#count { display:none } }
+    .press .filters { display:grid; grid-template-columns:9rem 15rem 1fr }
+    .press #query { width:100%; min-width:0 }
+    #year { min-height:44px; padding:8px 12px; border:1px solid #bac3ca; border-radius:5px; background:white; font-size:1rem }
+    .press .feedback { flex-wrap:wrap; gap:8px }
+    .press .group { margin-top:32px }
+    .press .entries li { grid-template-columns:6rem minmax(0,1fr) 12rem }
+    .press h3 { font-weight:600; line-height:1.45; text-wrap:pretty }
+    .press h3 a { color:inherit; text-decoration:none }
+    .press h3 a:hover { color:var(--accent); text-decoration:underline }
+    .press .outlets { display:flex; flex-wrap:wrap; gap:0 18px; margin-top:7px }
+    .outlets a { padding:4px 0; line-height:1.5; color:var(--accent); text-decoration:none }
+    .outlets a::after { content:" ↗"; font-size:.83em }
+    .outlets a:hover { text-decoration:underline }
+    .press .format { padding-top:5px; letter-spacing:.045em }
+    .press .source { display:block; text-decoration:underline }
+    .press .note { margin-top:32px; font-size:.9rem; max-width:70ch }
+    @media(max-width:840px) {
+      .press .entries li { grid-template-columns:auto 1fr; gap:9px }
+      .press .filters { grid-template-columns:2fr 3fr; gap:10px }
+      .press .filters > * { min-width:0; font-size:1rem }
+      .press #query { grid-column:1/-1 }
+      .press .format { padding-top:1px }
+      .press .source { display:inline-block; margin:0 0 0 14px }
+      .press .outlets { gap:2px 18px }
+      .outlets a { padding:7px 0 }
+    }
+    @media(max-width:440px) {
+      .press #year,.press #category { padding-inline:6px; font-size:.9rem }
+      .press .format { font-size:.65rem; letter-spacing:.02em }
+      .press .source { font-size:.8rem; margin-left:8px }
+    }
+    @media print { .press .filters,.press .feedback { display:none } .press li { break-inside:avoid } }
+  </style>
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast">
+    <nav class="wrap" aria-label="Main" lang="en">
+      <a class="brand" href="index.html">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M4 29 10 9 26 4 36 20 27 35 4 29 20 21 10 9M26 4 20 21 27 35M20 21 36 20" stroke="currentColor" stroke-width="1.4"/>
+          <g fill="currentColor"><circle cx="4" cy="29" r="2.5"/><circle cx="10" cy="9" r="2.6"/><circle cx="26" cy="4" r="2.5"/><circle cx="36" cy="20" r="2.5"/><circle cx="27" cy="35" r="2.5"/></g>
+          <circle cx="20" cy="21" r="4" fill="#ff967d"/>
+        </svg>Hee-Kap Ahn
+      </a>
+      <button hidden id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <div id="navlinks">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="talks.html" aria-current="true">Talks</a>
+        <a href="https://algo.postech.ac.kr/?page_id=1262">Projects</a>
+        <a href="cv-2027.pdf">CV ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="archive wrap press">
+      <div class="archive-top">
+        <div>
+          <p class="kicker">Hee-Kap Ahn &nbsp; / &nbsp; POSTECH</p>
+          <h1><span lang="en">Media Coverage</span><span lang="ko">언론 보도</span></h1>
+        </div>
+        <button hidden id="lang" type="button" lang="ko">한국어</button>
+      </div>
+      <nav class="archive-tabs" aria-label="Talks and media">
+        <a href="talks.html"><span lang="en">Talks &amp; Lectures</span><span lang="ko">강연과 강의</span></a>
+        <a href="media.html" aria-current="page"><span lang="en">Media Coverage</span><span lang="ko">언론 보도</span></a>
+      </nav>
+
+      <div class="filters" hidden>
+        <select id="year" aria-label="Filter by year">
+          <option value="" data-ko="전체 연도">All years</option>
+          <option value="2026" data-ko="2026년">2026</option>
+          <option value="2025" data-ko="2025년">2025</option>
+          <option value="2024" data-ko="2024년">2024</option>
+          <option value="2023" data-ko="2023년">2023</option>
+          <option value="2022" data-ko="2022년">2022</option>
+          <option value="2021" data-ko="2021년">2021</option>
+          <option value="2020" data-ko="2020년">2020</option>
+          <option value="2019" data-ko="2019년">2019</option>
+          <option value="2018" data-ko="2018년">2018</option>
+          <option value="2016" data-ko="2016년">2016</option>
+          <option value="2015" data-ko="2015년">2015</option>
+          <option value="2009" data-ko="2009년">2009</option>
+        </select>
+        <select id="category" aria-label="Filter by type">
+          <option value="" data-ko="전체 유형">All types</option>
+          <option value="interview" data-ko="인터뷰">Interviews</option>
+          <option value="broadcast" data-ko="방송·영상">TV &amp; video</option>
+          <option value="talk" data-ko="강연">Talks</option>
+          <option value="research" data-ko="연구">Research</option>
+          <option value="education" data-ko="교육·대학">Education</option>
+          <option value="honor" data-ko="인사·수상">Appointments &amp; awards</option>
+        </select>
+        <input id="query" type="search" aria-label="Search topics or outlets" placeholder="Search topics or outlets">
+      </div>
+      <div class="feedback">
+        <span role="status" id="count">42 stories · 107 links</span>
+        <button type="button" id="clear" hidden><span lang="en">Clear filters</span><span lang="ko">필터 초기화</span></button>
+      </div>
+      <section class="group" id="year-2026">
+        <h2>2026 <small>10</small></h2>
+        <ul class="entries">
+        <li data-type="education" id="media-apex-work">
+          <time datetime="2026-12-24"><span lang="en">Dec 24</span><span lang="ko">12월 24일</span></time>
+          <div>
+            <h3><a href="https://biz.heraldcorp.com/article/10979408"><span lang="en">How the APEX exam measures the way people work with AI</span><span lang="ko">AI를 활용해 일하는 과정을 평가하는 APEX 시험</span></a></h3>
+            <p class="outlets">
+              <a href="https://biz.heraldcorp.com/article/10979408"><span lang="en">Herald Business</span><span lang="ko">헤럴드경제</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="talk" id="media-campus-forum">
+          <time datetime="2026-12-01"><span lang="en">Dec 1</span><span lang="ko">12월 1일</span></time>
+          <div>
+            <h3><a href="https://www.joongang.co.kr/article/25483646"><span lang="en">How AI is changing university administration at POSTECH and Sungkyunkwan University</span><span lang="ko">성균관대·포스텍 행정혁신포럼에서 논의한 AI 시대의 대학 행정</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.joongang.co.kr/article/25483646"><span lang="en">JoongAng</span><span lang="ko">중앙일보</span></a>
+              <a href="https://edu.donga.com/news/articleView.html?idxno=114153"><span lang="en">E-Donga</span><span lang="ko">E동아</span></a>
+              <a href="https://www.popcornnews.net/news/articleView.html?idxno=142067"><span lang="en">Popcorn News</span><span lang="ko">팝콘뉴스</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2026-1126"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="talk" id="media-aiq">
+          <time datetime="2026-11"><span lang="en">Nov</span><span lang="ko">11월</span></time>
+          <div>
+            <h3><a href="https://www.etnews.com/20261116000042"><span lang="en">What should universities teach when AI can answer the questions? The POSTECH AI:Q keynote</span><span lang="ko">AI가 답을 제시하는 시대, 대학은 무엇을 가르칠까? 포스텍 AI:Q 기조강연</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.etnews.com/20261116000042"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+              <a href="https://www.ksmnews.co.kr/news/view.php?idx=630435"><span lang="en">Gyeongsang Maeil · Report</span><span lang="ko">경상매일신문 · 현장</span></a>
+              <a href="https://dongascience.com/ko/news/80901"><span lang="en">Dong-A Science</span><span lang="ko">동아사이언스</span></a>
+              <a href="https://www.ksmnews.co.kr/news/view.php?idx=629812"><span lang="en">Gyeongsang Maeil · Preview</span><span lang="ko">경상매일신문 · 예고</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2026-1119"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="interview" id="media-apex">
+          <time datetime="2026-10-16"><span lang="en">Oct 16</span><span lang="ko">10월 16일</span></time>
+          <div>
+            <h3><a href="https://biz.heraldcorp.com/article/10905249"><span lang="en">How to assess judgment in AI-assisted work</span><span lang="ko">AI를 활용할 때 판단력을 어떻게 평가할까? APEX 개발 인터뷰</span></a></h3>
+            <p class="outlets">
+              <a href="https://biz.heraldcorp.com/article/10905249"><span lang="en">Herald Business</span><span lang="ko">헤럴드경제</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="education" id="media-ai-major">
+          <time datetime="2026-10-07"><span lang="en">Oct 7</span><span lang="ko">10월 7일</span></time>
+          <div>
+            <h3><a href="https://times.postech.ac.kr/news/articleView.html?idxno=24339"><span lang="en">Why POSTECH is launching an undergraduate AI department</span><span lang="ko">포스텍이 인공지능학과를 신설하는 이유와 AI중심대학 교육 계획</span></a></h3>
+            <p class="outlets">
+              <a href="https://times.postech.ac.kr/news/articleView.html?idxno=24339"><span lang="en">The POSTECH Times</span><span lang="ko">포항공대신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="interview" id="media-jobs">
+          <time datetime="2026-10-07"><span lang="en">Oct 7</span><span lang="ko">10월 7일</span></time>
+          <div>
+            <h3><a href="https://times.postech.ac.kr/news/articleView.html?idxno=24327"><span lang="en">Preparing students for a first job in the age of AI agents</span><span lang="ko">AI 에이전트 시대, 청년의 첫 일자리와 대학의 역할</span></a></h3>
+            <p class="outlets">
+              <a href="https://times.postech.ac.kr/news/articleView.html?idxno=24327"><span lang="en">The POSTECH Times</span><span lang="ko">포항공대신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="talk" id="media-sunlin">
+          <time datetime="2026-07-16"><span lang="en">Jul 16</span><span lang="ko">7월 16일</span></time>
+          <div>
+            <h3><a href="https://www.newsprime.co.kr/news/article/?no=740631&amp;sec_no="><span lang="en">Teaching with AI at Sunlin University’s faculty workshop</span><span lang="ko">선린대 교수법 워크숍에서 살펴본 AI 시대의 교수 역할</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.newsprime.co.kr/news/article/?no=740631&amp;sec_no="><span lang="en">Prime Economy</span><span lang="ko">프라임경제</span></a>
+              <a href="https://www.mt.co.kr/policy/2026/07/16/2026071616444226243"><span lang="en">Money Today</span><span lang="ko">머니투데이</span></a>
+              <a href="https://www.joongdo.co.kr/web/view.php?key=20260716010005006"><span lang="en">Joongdo Ilbo</span><span lang="ko">중도일보</span></a>
+              <a href="https://thinkstory.co.kr/ko-kr/articles/14415"><span lang="en">Think News</span><span lang="ko">Think뉴스</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2026-0714"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="talk" id="media-smart-factory">
+          <time datetime="2026-06"><span lang="en">Jun</span><span lang="ko">6월</span></time>
+          <div>
+            <h3><a href="https://www.newsis.com/view/NISX20260611_0003665544"><span lang="en">Algorithms for improving smart factory productivity at Apple SME Week</span><span lang="ko">애플 SME Week 기조강연에서 소개한 스마트 팩토리 생산성 최적화 알고리즘</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.newsis.com/view/NISX20260611_0003665544"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://www.kmib.co.kr/article/20260611500312"><span lang="en">Kukmin Ilbo</span><span lang="ko">국민일보</span></a>
+              <a href="https://www.etnews.com/20260611000093"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+              <a href="https://kbmaeil.com/article/20260611500119"><span lang="en">Gyeongbuk Maeil</span><span lang="ko">경북매일</span></a>
+              <a href="https://www.dnews.co.kr/uhtml/view.jsp?idxno=202606110727566240919"><span lang="en">DNews</span><span lang="ko">대한경제</span></a>
+              <a href="https://www.newsprime.co.kr/news/article/?no=736459&amp;sec_no="><span lang="en">Prime Economy</span><span lang="ko">프라임경제</span></a>
+              <a href="https://www.firstnews.co.kr/news/articleView.html?idxno=113147"><span lang="en">First News</span><span lang="ko">퍼스트뉴스</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2026-0609"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="talk" id="media-sme-preview">
+          <time datetime="2026-05-13"><span lang="en">May 13</span><span lang="ko">5월 13일</span></time>
+          <div>
+            <h3><a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03716246645448592"><span lang="en">Apple’s manufacturing R&amp;D center announces its SME Week keynote and workshops</span><span lang="ko">애플 제조업 R&amp;D 지원센터의 SME Week 기조강연과 중소기업 교육 예고</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03716246645448592"><span lang="en">Edaily</span><span lang="ko">이데일리</span></a>
+              <a href="https://www.newsis.com/view/NISX20260513_0003627896"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://kbmaeil.com/article/20260513500380"><span lang="en">Gyeongbuk Maeil</span><span lang="ko">경북매일</span></a>
+              <a href="https://www.fnnews.com/news/202605131011022924"><span lang="en">Financial News</span><span lang="ko">파이낸셜뉴스</span></a>
+              <a href="https://m.dailian.co.kr/news/view/1643925/%EC%95%A0%ED%94%8C-%EC%A0%9C%EC%A1%B0%EC%97%85-RampD-%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0-SM-2026"><span lang="en">Dailian</span><span lang="ko">데일리안</span></a>
+              <a href="https://www.newsworks.co.kr/news/articleViewAmp.html?idxno=840586"><span lang="en">Newsworks</span><span lang="ko">뉴스웍스</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2026-0609"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="talk" id="media-mungyeong">
+          <time datetime="2026-04-14"><span lang="en">Apr 14</span><span lang="ko">4월 14일</span></time>
+          <div>
+            <h3><a href="https://m.smnews.co.kr/view.php?idx=292049"><span lang="en">Living with AI, a lecture for parents in Mungyeong</span><span lang="ko">문경교육지원청 영재교육원 학부모 특강 ‘AI와의 동행’</span></a></h3>
+            <p class="outlets">
+              <a href="https://m.smnews.co.kr/view.php?idx=292049"><span lang="en">Semyeong Ilbo</span><span lang="ko">세명일보</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2026-0411"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2025">
+        <h2>2025 <small>4</small></h2>
+        <ul class="entries">
+        <li data-type="talk" id="media-kedu">
+          <time datetime="2025-12"><span lang="en">Dec</span><span lang="ko">12월</span></time>
+          <div>
+            <h3><a href="https://api.emetro.co.kr/article/20251229500581"><span lang="en">Leading schools through changes in AI and education</span><span lang="ko">경북교육지도자 연수에서 논의한 AI 시대 교육기관장의 역할</span></a></h3>
+            <p class="outlets">
+              <a href="https://api.emetro.co.kr/article/20251229500581"><span lang="en">Metro Seoul</span><span lang="ko">메트로신문</span></a>
+              <a href="https://m.ekn.kr/view.php?key=20251229021532595"><span lang="en">Energy Economy</span><span lang="ko">에너지경제신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span><a class="source talk-link" href="talks.html#talk-2025-1229"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="broadcast" id="media-pohang-startups">
+          <time datetime="2025-12-22"><span lang="en">Dec 22</span><span lang="ko">12월 22일</span></time>
+          <div>
+            <h3><a href="https://www.phmbc.co.kr/www/news/desk_news?idx=199075&amp;mode=view"><span lang="en">From the Apple Developer Academy to founding a startup in downtown Pohang</span><span lang="ko">애플 디벨로퍼 아카데미에서 포항 구도심 청년 창업으로</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.phmbc.co.kr/www/news/desk_news?idx=199075&amp;mode=view"><span lang="en">Pohang MBC</span><span lang="ko">포항MBC</span></a>
+              <a href="https://dgmbc.com/NewsArticle/815495"><span lang="en">Daegu MBC</span><span lang="ko">대구MBC</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">TV &amp; video</span><span lang="ko">방송·영상</span></div>
+        </li>
+        <li data-type="honor" id="media-msit">
+          <time datetime="2025-12-11"><span lang="en">Dec 11</span><span lang="ko">12월 11일</span></time>
+          <div>
+            <h3><a href="https://www.yna.co.kr/view/AKR20251211069900053"><span lang="en">Minister of Science and ICT Award for research on dynamic geometric data structures</span><span lang="ko">동적 기하환경의 자료구조·알고리즘 연구로 과학기술정보통신부 장관상 수상</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.yna.co.kr/view/AKR20251211069900053"><span lang="en">Yonhap</span><span lang="ko">연합뉴스</span></a>
+              <a href="https://www.newsis.com/view/NISX20251211_0003437025"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://www.segye.com/newsView/20251211516926"><span lang="en">Segye Ilbo</span><span lang="ko">세계일보</span></a>
+              <a href="https://www.kbmaeil.com/article/20251211500483"><span lang="en">Gyeongbuk Maeil</span><span lang="ko">경북매일</span></a>
+              <a href="https://m.joongdo.co.kr/view.php?key=20251211010004704"><span lang="en">Joongdo Ilbo</span><span lang="ko">중도일보</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Appointments &amp; awards</span><span lang="ko">인사·수상</span><a class="source talk-link" href="talks.html#talk-2025-1203"><span lang="en">Related talk →</span><span lang="ko">관련 강연 →</span></a></div>
+        </li>
+        <li data-type="education" id="media-ai-talent">
+          <time datetime="2025-08"><span lang="en">Aug</span><span lang="ko">8월</span></time>
+          <div>
+            <h3><a href="https://www.etnews.com/20250814000025"><span lang="en">A national roundtable on combining AI training with industry expertise</span><span lang="ko">AI와 산업 전문성을 함께 갖춘 인재 양성을 위한 과기정통부 간담회</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.etnews.com/20250814000025"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+              <a href="https://mobile.newsis.com/view/NISX20250814_0003290184"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://www.fnnews.com/news/202508141000451147"><span lang="en">Financial News · Report</span><span lang="ko">파이낸셜뉴스 · 현장</span></a>
+              <a href="https://www.fnnews.com/news/202508141319435002"><span lang="en">Financial News · Policy</span><span lang="ko">파이낸셜뉴스 · 정책</span></a>
+              <a href="https://view.asiae.co.kr/article/2025081408513583976"><span lang="en">Asia Economy · Report</span><span lang="ko">아시아경제 · 현장</span></a>
+              <a href="https://view.asiae.co.kr/article/2025081412330487117"><span lang="en">Asia Economy · Policy</span><span lang="ko">아시아경제 · 정책</span></a>
+              <a href="https://www.edaily.co.kr/News/Read?newsId=03647366642267320"><span lang="en">Edaily</span><span lang="ko">이데일리</span></a>
+              <a href="https://www.the-pr.co.kr/news/articleView.html?idxno=53966"><span lang="en">The PR</span><span lang="ko">더피알</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2024">
+        <h2>2024 <small>9</small></h2>
+        <ul class="entries">
+        <li data-type="education" id="media-investment">
+          <time datetime="2024-11-19"><span lang="en">Nov 19</span><span lang="ko">11월 19일</span></time>
+          <div>
+            <h3><a href="https://www.joongang.co.kr/article/25293361"><span lang="en">POSTECH’s ten-year investment in teaching and research</span><span lang="ko">중앙일보 대학평가에서 소개한 포스텍의 교육·연구 투자 계획</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.joongang.co.kr/article/25293361"><span lang="en">JoongAng</span><span lang="ko">중앙일보</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="research" id="media-ai-hub">
+          <time datetime="2024-10-28"><span lang="en">Oct 28</span><span lang="ko">10월 28일</span></time>
+          <div>
+            <h3><a href="https://www.etnews.com/20241028000345"><span lang="en">Opening of Korea’s national AI research hub</span><span lang="ko">국가 AI 연구거점 개소식 현장 사진</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.etnews.com/20241028000345"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Research</span><span lang="ko">연구</span></div>
+        </li>
+        <li data-type="talk" id="media-aim">
+          <time datetime="2024-10-24"><span lang="en">Oct 24</span><span lang="ko">10월 24일</span></time>
+          <div>
+            <h3><a href="https://digitalchosun.dizzo.com/site/data/html_dir/2024/10/24/2024102480086.html"><span lang="en">Opening remarks on productivity and safety at AIM with POSTECH</span><span lang="ko">AIM with POSTECH 개회사에서 짚은 제조 AI와 산업 안전</span></a></h3>
+            <p class="outlets">
+              <a href="https://digitalchosun.dizzo.com/site/data/html_dir/2024/10/24/2024102480086.html"><span lang="en">Digital Chosun</span><span lang="ko">디지틀조선일보</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span></div>
+        </li>
+        <li data-type="broadcast" id="media-glocal">
+          <time datetime="2024-09-26"><span lang="en">Sep 26</span><span lang="ko">9월 26일</span></time>
+          <div>
+            <h3><a href="https://www.phmbc.co.kr/www/television/end_program/sisanal?idx=192867&amp;page=3&amp;mode=view"><span lang="en">Pohang MBC panel on the role of local universities in regional growth</span><span lang="ko">포항MBC ‘시사 날’에서 논의한 글로컬대학과 지역의 동반 성장</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.phmbc.co.kr/www/television/end_program/sisanal?idx=192867&amp;page=3&amp;mode=view"><span lang="en">Pohang MBC</span><span lang="ko">포항MBC</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">TV &amp; video</span><span lang="ko">방송·영상</span></div>
+        </li>
+        <li data-type="education" id="media-kita-3">
+          <time datetime="2024-09-05"><span lang="en">Sep 5</span><span lang="ko">9월 5일</span></time>
+          <div>
+            <h3><a href="https://www.ajunews.com/view/20240905083408945"><span lang="en">Third POSTECH–KITA executive program in artificial intelligence</span><span lang="ko">포스텍·한국무역협회 제3기 인공지능 최고경영자 과정</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.ajunews.com/view/20240905083408945"><span lang="en">Aju Business Daily</span><span lang="ko">아주경제</span></a>
+              <a href="https://biz.heraldcorp.com/article/3468039"><span lang="en">Herald Business</span><span lang="ko">헤럴드경제</span></a>
+              <a href="https://www.sentv.co.kr/article/view/sentv202409050038"><span lang="en">Seoul Economic TV</span><span lang="ko">서울경제TV</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="interview" id="media-undergraduate">
+          <time datetime="2024-03-22"><span lang="en">Mar 22</span><span lang="ko">3월 22일</span></time>
+          <div>
+            <h3><a href="https://times.postech.ac.kr/news/articleView.html?idxno=23050"><span lang="en">How POSTECH plans to support undergraduates</span><span lang="ko">포스텍 제2 건학과 학부생 지원 계획</span></a></h3>
+            <p class="outlets">
+              <a href="https://times.postech.ac.kr/news/articleView.html?idxno=23050"><span lang="en">The POSTECH Times</span><span lang="ko">포항공대신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="interview" id="media-graduate">
+          <time datetime="2024-02-29"><span lang="en">Feb 29</span><span lang="ko">2월 29일</span></time>
+          <div>
+            <h3><a href="https://times.postech.ac.kr/news/articleView.html?idxno=22995"><span lang="en">Graduate student support under POSTECH’s new investment plan</span><span lang="ko">포스텍 대규모 투자 계획과 대학원생 처우 개선</span></a></h3>
+            <p class="outlets">
+              <a href="https://times.postech.ac.kr/news/articleView.html?idxno=22995"><span lang="en">The POSTECH Times</span><span lang="ko">포항공대신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="interview" id="media-strategy">
+          <time datetime="2024-02-29"><span lang="en">Feb 29</span><span lang="ko">2월 29일</span></time>
+          <div>
+            <h3><a href="https://times.postech.ac.kr/news/articleView.html?idxno=22985"><span lang="en">POSTECH’s plans for a second founding</span><span lang="ko">포스텍 제2 건학의 배경과 대학의 발전 방향</span></a></h3>
+            <p class="outlets">
+              <a href="https://times.postech.ac.kr/news/articleView.html?idxno=22985"><span lang="en">The POSTECH Times</span><span lang="ko">포항공대신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="education" id="media-glocal-30">
+          <time datetime="2024-02-01"><span lang="en">Feb 1</span><span lang="ko">2월 1일</span></time>
+          <div>
+            <h3><a href="https://mobile.newsis.com/view/NISX20240201_0002612504"><span lang="en">Regional cooperation and entrepreneurship through the Glocal University 30 initiative</span><span lang="ko">글로컬대학 30을 통한 경북 지역 대학 협력과 창업 지원</span></a></h3>
+            <p class="outlets">
+              <a href="https://mobile.newsis.com/view/NISX20240201_0002612504"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://www.kmib.co.kr/article/20240201500512"><span lang="en">Kukmin Ilbo</span><span lang="ko">국민일보</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2023">
+        <h2>2023 <small>4</small></h2>
+        <ul class="entries">
+        <li data-type="education" id="media-academy">
+          <time datetime="2023-12"><span lang="en">Dec</span><span lang="ko">12월</span></time>
+          <div>
+            <h3><a href="https://www.imaeil.com/page/view/2023120410534629770"><span lang="en">Student apps at the Apple Developer Academy showcase in Pohang</span><span lang="ko">포항 애플 디벨로퍼 아카데미 2기 수료생의 앱 개발 성과</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.imaeil.com/page/view/2023120410534629770"><span lang="en">Maeil Shinmun</span><span lang="ko">매일신문</span></a>
+              <a href="https://view.asiae.co.kr/article/2023120415035733244"><span lang="en">Asia Economy</span><span lang="ko">아시아경제</span></a>
+              <a href="https://inews24.com/view/1661793"><span lang="en">iNews24</span><span lang="ko">아이뉴스24</span></a>
+              <a href="https://www.polinews.co.kr/news/articleView.html?idxno=626761"><span lang="en">PoliNews</span><span lang="ko">폴리뉴스</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="education" id="media-sme">
+          <time datetime="2023-11-24"><span lang="en">Nov 24</span><span lang="ko">11월 24일</span></time>
+          <div>
+            <h3><a href="https://www.metroseoul.co.kr/article/20231124500432"><span lang="en">Apple SME Week brings manufacturers together for hands-on training</span><span lang="ko">애플 제조업 R&amp;D 지원센터의 중소기업 실습 교육과 기술 교류</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.metroseoul.co.kr/article/20231124500432"><span lang="en">Metro Seoul</span><span lang="ko">메트로신문</span></a>
+              <a href="https://www.newsis.com/view/NISX20231124_0002534182"><span lang="en">Newsis · Support</span><span lang="ko">뉴시스 · 지원 사업</span></a>
+              <a href="https://mobile.newsis.com/view/NISX20231124_0002534355"><span lang="en">Newsis · Program</span><span lang="ko">뉴시스 · 프로그램</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="education" id="media-kita">
+          <time datetime="2023-09-07"><span lang="en">Sep 7</span><span lang="ko">9월 7일</span></time>
+          <div>
+            <h3><a href="https://www.etnews.com/20230907000040"><span lang="en">Teaching AI to executives with the Korea International Trade Association</span><span lang="ko">무역협회와 포스텍의 인공지능 최고경영자 과정 강사진 소개</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.etnews.com/20230907000040"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+              <a href="https://api.emetro.co.kr/article/20230907500166"><span lang="en">Metro Seoul</span><span lang="ko">메트로신문</span></a>
+              <a href="https://m.asiatime.co.kr/article/20230907500344"><span lang="en">Asia Times</span><span lang="ko">아시아타임즈</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="honor" id="media-planning">
+          <time datetime="2023-08-31"><span lang="en">Aug 31</span><span lang="ko">8월 31일</span></time>
+          <div>
+            <h3><a href="https://m.dongascience.com/ko/news/61421"><span lang="en">Appointment as Vice President for Planning at POSTECH</span><span lang="ko">포스텍 기획처장 선임</span></a></h3>
+            <p class="outlets">
+              <a href="https://m.dongascience.com/ko/news/61421"><span lang="en">Dong-A Science</span><span lang="ko">동아사이언스</span></a>
+              <a href="https://www.newsis.com/view/NISX20230831_0002433190"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://www.mt.co.kr/society/2023/08/31/2023083116493788339"><span lang="en">Money Today</span><span lang="ko">머니투데이</span></a>
+              <a href="https://www.mk.co.kr/news/society/10819408"><span lang="en">Maeil Business</span><span lang="ko">매일경제</span></a>
+              <a href="https://www.fnnews.com/news/202308310926129873"><span lang="en">Financial News</span><span lang="ko">파이낸셜뉴스</span></a>
+              <a href="https://www.yeongnam.com/web/view.php?key=20230831010004143"><span lang="en">Yeongnam Ilbo</span><span lang="ko">영남일보</span></a>
+              <a href="https://kbmaeil.com/article/202308310370790"><span lang="en">Gyeongbuk Maeil</span><span lang="ko">경북매일</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Appointments &amp; awards</span><span lang="ko">인사·수상</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2022">
+        <h2>2022 <small>5</small></h2>
+        <ul class="entries">
+        <li data-type="education" id="media-cs-demand">
+          <time datetime="2022-12-03"><span lang="en">Dec 3</span><span lang="ko">12월 3일</span></time>
+          <div>
+            <h3><a href="https://www.joongang.co.kr/article/25122709"><span lang="en">Meeting the demand for computer science courses and teaching problem solving</span><span lang="ko">컴퓨터공학 수강 수요 증가와 문제 해결 중심의 교육과정</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.joongang.co.kr/article/25122709"><span lang="en">JoongAng</span><span lang="ko">중앙일보</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        <li data-type="interview" id="media-algorithms-ai">
+          <time datetime="2022-08-29"><span lang="en">Aug 29</span><span lang="ko">8월 29일</span></time>
+          <div>
+            <h3><a href="https://cse.postech.ac.kr/csepostech/news/new.do?articleNo=21291&amp;mode=view&amp;title=AI+%EC%97%B0%EA%B5%AC+%EC%A4%91%EC%B6%94%EB%8A%94+%E2%80%98%EC%95%8C%EA%B3%A0%EB%A6%AC%EB%93%AC%E2%80%99..%EC%9D%B8%EC%9E%AC+%ED%99%95%EB%B3%B4+%ED%9E%98%EC%8D%A8%EC%95%BC+%5B%EC%95%88%ED%9D%AC%EA%B0%91+%EA%B5%90%EC%88%98%5D"><span lang="en">Why AI research needs more specialists in algorithms</span><span lang="ko">AI 연구의 토대인 알고리즘과 연구자 양성</span></a></h3>
+            <p class="outlets">
+              <a href="https://cse.postech.ac.kr/csepostech/news/new.do?articleNo=21291&amp;mode=view&amp;title=AI+%EC%97%B0%EA%B5%AC+%EC%A4%91%EC%B6%94%EB%8A%94+%E2%80%98%EC%95%8C%EA%B3%A0%EB%A6%AC%EB%93%AC%E2%80%99..%EC%9D%B8%EC%9E%AC+%ED%99%95%EB%B3%B4+%ED%9E%98%EC%8D%A8%EC%95%BC+%5B%EC%95%88%ED%9D%AC%EA%B0%91+%EA%B5%90%EC%88%98%5D"><span lang="en">Digital Chosun · CSE reprint</span><span lang="ko">디지틀조선일보 · 학과 게재본</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="research" id="media-lab">
+          <time datetime="2022-01-05"><span lang="en">Jan 5</span><span lang="ko">1월 5일</span></time>
+          <div>
+            <h3><a href="https://www.dongascience.com/ko/news/51467"><span lang="en">Inside the Algorithms Lab, from locating hospitals to routing robots</span><span lang="ko">포스텍 알고리즘 연구실 탐방, 병원 입지 선정부터 로봇 경로 탐색까지</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.dongascience.com/ko/news/51467"><span lang="en">Dong-A Science</span><span lang="ko">동아사이언스</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Research</span><span lang="ko">연구</span></div>
+        </li>
+        <li data-type="broadcast" id="media-lab-video">
+          <time datetime="2022-01-04"><span lang="en">Jan 4</span><span lang="ko">1월 4일</span></time>
+          <div>
+            <h3><a href="https://www.youtube.com/watch?v=T1eJ6r5aW7k"><span lang="en">A video tour of geometric optimization at the Algorithms Lab</span><span lang="ko">동아사이언스 랩큐멘터리로 보는 알고리즘 연구실의 기하 최적화 연구</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.youtube.com/watch?v=T1eJ6r5aW7k"><span lang="en">Dong-A Science TV</span><span lang="ko">동아사이언스TV</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">TV &amp; video</span><span lang="ko">방송·영상</span></div>
+        </li>
+        <li data-type="honor" id="media-chair">
+          <time datetime="2022-01"><span lang="en">Jan</span><span lang="ko">1월</span></time>
+          <div>
+            <h3><a href="https://www.yna.co.kr/view/AKR20220103149500053"><span lang="en">POSTECH names its endowed professors, including the Mueunjae Chair</span><span lang="ko">포스텍 무은재 석좌교수 선정 보도</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.yna.co.kr/view/AKR20220103149500053"><span lang="en">Yonhap</span><span lang="ko">연합뉴스</span></a>
+              <a href="https://www.nocutnews.co.kr/news/5683208"><span lang="en">NoCut News</span><span lang="ko">노컷뉴스</span></a>
+              <a href="https://www.segye.com/newsView/20220104508078"><span lang="en">Segye Ilbo</span><span lang="ko">세계일보</span></a>
+              <a href="https://news.unn.net/news/articleView.html?idxno=522029"><span lang="en">University News Network</span><span lang="ko">한국대학신문</span></a>
+              <a href="https://www.kbmaeil.com/article/202201030324678"><span lang="en">Gyeongbuk Maeil</span><span lang="ko">경북매일</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Appointments &amp; awards</span><span lang="ko">인사·수상</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2021">
+        <h2>2021 <small>1</small></h2>
+        <ul class="entries">
+        <li data-type="education" id="media-online">
+          <time datetime="2021-06-30"><span lang="en">Jun 30</span><span lang="ko">6월 30일</span></time>
+          <div>
+            <h3><a href="https://www.khan.co.kr/article/202106301433001"><span lang="en">Remote teaching at POSTECH during the pandemic</span><span lang="ko">코로나19 시기 포스텍 비대면 강의 현장 사진</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.khan.co.kr/article/202106301433001"><span lang="en">Kyunghyang Shinmun</span><span lang="ko">경향신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Education</span><span lang="ko">교육·대학</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2020">
+        <h2>2020 <small>2</small></h2>
+        <ul class="entries">
+        <li data-type="interview" id="media-fairness">
+          <time datetime="2020-11-06"><span lang="en">Nov 6</span><span lang="ko">11월 6일</span></time>
+          <div>
+            <h3><a href="https://www.mk.co.kr/news/economy/9595339"><span lang="en">Who is responsible for fairness in online news recommendations?</span><span lang="ko">포털 뉴스 추천 알고리즘의 공정성과 설계자의 책임</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.mk.co.kr/news/economy/9595339"><span lang="en">MK Economy</span><span lang="ko">매경이코노미</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        <li data-type="honor" id="media-editor">
+          <time datetime="2020-10"><span lang="en">Oct</span><span lang="ko">10월</span></time>
+          <div>
+            <h3><a href="https://www.dongascience.com/ko/news/41026"><span lang="en">First Asian editor-in-chief of Computational Geometry: Theory and Applications</span><span lang="ko">국제학술지 Computational Geometry 아시아 최초 편집장 선임</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.dongascience.com/ko/news/41026"><span lang="en">Dong-A Science</span><span lang="ko">동아사이언스</span></a>
+              <a href="https://www.dongascience.com/en/news/41026"><span lang="en">Dong-A Science · English</span><span lang="ko">동아사이언스 · 영문</span></a>
+              <a href="https://www.chosun.com/economy/science/2020/10/29/BMWHD6M5QVBX3EWCGEOQJMCODQ/"><span lang="en">Chosun Ilbo</span><span lang="ko">조선일보</span></a>
+              <a href="https://www.etnews.com/20201028000040?m=1"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+              <a href="https://biz.heraldcorp.com/article/2465854"><span lang="en">Herald Business</span><span lang="ko">헤럴드경제</span></a>
+              <a href="https://www.newsis.com/view/NISX20201028_0001214418"><span lang="en">Newsis</span><span lang="ko">뉴시스</span></a>
+              <a href="https://tk.newdaily.co.kr/site/data/html/2020/10/28/2020102800078.html"><span lang="en">NewDaily</span><span lang="ko">뉴데일리</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Appointments &amp; awards</span><span lang="ko">인사·수상</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2019">
+        <h2>2019 <small>3</small></h2>
+        <ul class="entries">
+        <li data-type="talk" id="media-symposium">
+          <time datetime="2019-11-11"><span lang="en">Nov 11</span><span lang="ko">11월 11일</span></time>
+          <div>
+            <h3><a href="https://www.kbmaeil.com/article/201911110264217"><span lang="en">A panel on how POSTECH should respond to AI</span><span lang="ko">인공지능 시대 포스텍 혁신 방안 심포지엄 종합토론</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.kbmaeil.com/article/201911110264217"><span lang="en">Gyeongbuk Maeil</span><span lang="ko">경북매일</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span></div>
+        </li>
+        <li data-type="honor" id="media-information">
+          <time datetime="2019-09"><span lang="en">Sep</span><span lang="ko">9월</span></time>
+          <div>
+            <h3><a href="https://www.imaeil.com/page/view/2019090213375055267"><span lang="en">Appointment as Vice President for Academic Information Affairs at POSTECH</span><span lang="ko">포스텍 학술정보처장 선임</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.imaeil.com/page/view/2019090213375055267"><span lang="en">Maeil Shinmun</span><span lang="ko">매일신문</span></a>
+              <a href="https://www.dhnews.co.kr/news/view/179519820856975"><span lang="en">University Journal</span><span lang="ko">대학저널</span></a>
+              <a href="https://www.segye.com/newsView/20190902512480"><span lang="en">Segye Ilbo</span><span lang="ko">세계일보</span></a>
+              <a href="https://go.seoul.co.kr/news/newsView.php?id=20190903025014"><span lang="en">Seoul Shinmun</span><span lang="ko">서울신문</span></a>
+              <a href="https://www.khan.co.kr/article/201909022116015/amp"><span lang="en">Kyunghyang Shinmun</span><span lang="ko">경향신문</span></a>
+              <a href="https://www.mk.co.kr/news/society/8964932"><span lang="en">Maeil Business</span><span lang="ko">매일경제</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Appointments &amp; awards</span><span lang="ko">인사·수상</span></div>
+        </li>
+        <li data-type="research" id="media-essay">
+          <time datetime="2019-07-18"><span lang="en">Jul 18</span><span lang="ko">7월 18일</span></time>
+          <div>
+            <h3><a href="https://www.postech.ac.kr/kor/newscenter/postechian_list.do?articleNo=10210&amp;mode=view&amp;title=%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98+Algorithm+%EC%B5%9C%EC%A0%81%EC%9D%98+%EA%B8%B8%EC%97%90%EC%84%9C+%ED%95%9C%EA%B3%84+%EB%9B%B0%EC%96%B4%EB%84%98%EA%B8%B0"><span lang="en">Designing algorithms to find efficient routes around obstacles</span><span lang="ko">장애물을 피해 최적의 길을 찾는 알고리즘에 관한 기고</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.postech.ac.kr/kor/newscenter/postechian_list.do?articleNo=10210&amp;mode=view&amp;title=%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98+Algorithm+%EC%B5%9C%EC%A0%81%EC%9D%98+%EA%B8%B8%EC%97%90%EC%84%9C+%ED%95%9C%EA%B3%84+%EB%9B%B0%EC%96%B4%EB%84%98%EA%B8%B0"><span lang="en">POSTECHIAN · Essay</span><span lang="ko">포스테키안 · 기고</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Research</span><span lang="ko">연구</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2018">
+        <h2>2018 <small>1</small></h2>
+        <ul class="entries">
+        <li data-type="interview" id="media-sw-star">
+          <time datetime="2018-12-24"><span lang="en">Dec 24</span><span lang="ko">12월 24일</span></time>
+          <div>
+            <h3><a href="https://www.mk.co.kr/news/society/8609535"><span lang="en">Geometric algorithms for AI and the SW Star Lab project</span><span lang="ko">인공지능의 기초가 되는 기하 알고리즘과 SW스타랩 연구</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.mk.co.kr/news/society/8609535"><span lang="en">Maeil Business</span><span lang="ko">매일경제</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Interview</span><span lang="ko">인터뷰</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2016">
+        <h2>2016 <small>1</small></h2>
+        <ul class="entries">
+        <li data-type="research" id="media-pangyo">
+          <time datetime="2016-10-06"><span lang="en">Oct 6</span><span lang="ko">10월 6일</span></time>
+          <div>
+            <h3><a href="https://www.etnews.com/20161006000361"><span lang="en">POSTECH opens an AI and big data research office in Pangyo</span><span lang="ko">포스텍 판교 연구 거점과 AI·빅데이터 연구진 소개</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.etnews.com/20161006000361"><span lang="en">ETNews</span><span lang="ko">전자신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Research</span><span lang="ko">연구</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2015">
+        <h2>2015 <small>1</small></h2>
+        <ul class="entries">
+        <li data-type="talk" id="media-science-friday">
+          <time datetime="2015-03-02"><span lang="en">Mar 2</span><span lang="ko">3월 2일</span></time>
+          <div>
+            <h3><a href="https://www.imaeil.com/page/view/2015030205204708664"><span lang="en">Why divide space? A public science lecture on computational geometry</span><span lang="ko">금요일에 과학터치 강연에서 다룬 공간 분할의 원리</span></a></h3>
+            <p class="outlets">
+              <a href="https://www.imaeil.com/page/view/2015030205204708664"><span lang="en">Maeil Shinmun</span><span lang="ko">매일신문</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Talk</span><span lang="ko">강연</span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="group" id="year-2009">
+        <h2>2009 <small>1</small></h2>
+        <ul class="entries">
+        <li data-type="honor" id="media-sstd">
+          <time datetime="2009-07"><span lang="en">Jul</span><span lang="ko">7월</span></time>
+          <div>
+            <h3><a href="https://view.asiae.co.kr/article/2009071015510491989"><span lang="en">SSTD Best Paper Award for geometric algorithms for spatial skyline queries</span><span lang="ko">공간 스카이라인 질의 연구로 국제 데이터베이스 학술대회 SSTD 최우수논문상 수상</span></a></h3>
+            <p class="outlets">
+              <a href="https://view.asiae.co.kr/article/2009071015510491989"><span lang="en">Asia Economy</span><span lang="ko">아시아경제</span></a>
+              <a href="https://www.yeongnam.com/web/view.php?key=20090711.010200728120001"><span lang="en">Yeongnam Ilbo</span><span lang="ko">영남일보</span></a>
+              <a href="https://www.newswire.co.kr/newsRead.php?no=416410"><span lang="en">Newswire · Press release</span><span lang="ko">뉴스와이어 · 보도자료</span></a>
+            </p>
+          </div>
+          <div class="format"><span lang="en">Appointments &amp; awards</span><span lang="ko">인사·수상</span></div>
+        </li>
+        </ul>
+      </section>
+      <p class="note"><span lang="en">Reports on the same subject are grouped under a descriptive heading. Dates indicate when the coverage appeared. Most sources are in Korean.</span><span lang="ko">같은 주제의 보도는 한데 모아 제목을 붙였습니다. 날짜는 보도 시점이며, 매체명을 선택하면 기사나 방송을 볼 수 있습니다.</span></p>
+    </div>
+    <script>
+      const archive = document.querySelector('.archive');
+      const language = document.getElementById('lang');
+      const year = document.getElementById('year');
+      const category = document.getElementById('category');
+      const query = document.getElementById('query');
+      const clear = document.getElementById('clear');
+      const statusText = document.getElementById('count');
+      const options = [...archive.querySelectorAll('option')];
+      const names = options.map(o => o.text);
+      const groups = archive.querySelectorAll('.group');
+      const entries = new Map([...archive.querySelectorAll('.entries li')].map(item => {
+        const text = [...item.querySelectorAll('span')].map(el => el.textContent).join(' ');
+        return [item, { terms: (text + ' ' + item.querySelector('time').dateTime).toLowerCase(),
+                        links: item.querySelectorAll('.outlets a').length }];
+      }));
+      let korean = false;
+      function filter() {
+        const words = query.value.toLowerCase().trim().split(/\s+/);
+        let total = 0, links = 0;
+        for (const group of groups) {
+          let count = 0;
+          for (const item of group.querySelectorAll('li')) {
+            const info = entries.get(item);
+            item.hidden = Boolean((year.value && group.id !== 'year-' + year.value) ||
+              (category.value && item.dataset.type !== category.value) ||
+              !words.every(word => info.terms.includes(word)));
+            if (!item.hidden) { count++; links += info.links; }
+          }
+          group.hidden = count === 0;
+          group.querySelector('small').textContent = count;
+          total += count;
+        }
+        clear.hidden = !(year.value || category.value || query.value);
+        statusText.textContent = korean ? '주제 ' + total + '건 · 링크 ' + links + '개' :
+          total + (total === 1 ? ' story' : ' stories') + ' · ' + links + (links === 1 ? ' link' : ' links');
+        if (!total) statusText.textContent = korean ? '검색 결과가 없습니다.' : 'No matching stories.';
+      }
+      function setLanguage(koreanMode) {
+        korean = koreanMode;
+        document.documentElement.lang = korean ? 'ko' : 'en';
+        language.textContent = korean ? 'English' : '한국어';
+        language.lang = korean ? 'en' : 'ko';
+        archive.querySelector('.archive-tabs').setAttribute('aria-label', korean ? '강연 및 언론 보도' : 'Talks and media');
+        archive.querySelectorAll('.archive-tabs a, .talk-link').forEach(link => {
+          const url = new URL(link.href);
+          url.search = korean ? '?lang=ko' : '';
+          link.href = url.href;
+        });
+        options.forEach((o,i) => o.text = korean ? o.dataset.ko : names[i]);
+        year.setAttribute('aria-label', korean ? '연도 선택' : 'Filter by year');
+        category.setAttribute('aria-label', korean ? '유형 선택' : 'Filter by type');
+        query.placeholder = korean ? '주제 또는 매체명 검색' : 'Search topics or outlets';
+        query.setAttribute('aria-label', query.placeholder);
+        filter();
+      }
+      language.addEventListener('click', () => {
+        setLanguage(!korean);
+        const url = new URL(location.href);
+        if (korean) url.searchParams.set('lang','ko');
+        else url.searchParams.delete('lang');
+        history.replaceState(null, '', url);
+      });
+      setLanguage(new URLSearchParams(location.search).get('lang') === 'ko');
+      query.addEventListener('input', filter);
+      year.addEventListener('change', filter);
+      category.addEventListener('change', filter);
+      clear.addEventListener('click', () => {
+        year.value = category.value = query.value = '';
+        filter();
+        query.focus();
+      });
+      language.hidden = archive.querySelector('.filters').hidden = false;
+    </script>
+  </main>
+  <footer lang="en"><div class="wrap"><span>© Hee-Kap Ahn · POSTECH</span><a href="#top">Back to top ↑</a></div></footer>
+  <script>
+    const menu = document.getElementById('menu');
+    menu.hidden = false;
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      menu.setAttribute('aria-expanded', String(open));
+      menu.textContent = open ? 'Close ×' : 'Menu';
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        menu.click();
+        menu.focus();
+      }
+    });
+  </script>
+</body>
+</html>

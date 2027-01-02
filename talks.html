@@ -11,6 +11,15 @@
   <meta property="og:image" content="https://heekap.github.io/assets/heekap-speaking.png">
   <link rel="icon" href="assets/algo-icon.png">
   <link rel="stylesheet" href="css/academic.css">
+  <style>
+    .archive-tabs { display:flex; gap:clamp(22px,4vw,44px); margin-top:28px; border-bottom:1px solid var(--rule) }
+    .archive-tabs a { padding:10px 0 12px; color:var(--muted); font-weight:550; text-decoration:none }
+    .archive-tabs a:hover,.archive-tabs [aria-current] { color:var(--accent); box-shadow:inset 0 -3px var(--accent) }
+    .archive-tabs [aria-current] { font-weight:700 }
+    .archive-tabs + .filters { margin-top:22px }
+    @media(max-width:400px) { .archive-tabs { font-size:.92rem } }
+    @media print { .archive-tabs,#count { display:none } }
+  </style>
 </head>
 <body id="top">
   <a href="#main" class="skip">Skip to content</a>
@@ -43,6 +52,10 @@
         </div>
         <button hidden id="lang" type="button" lang="ko">한국어</button>
       </div>
+      <nav class="archive-tabs" aria-label="Talks and media">
+        <a href="talks.html" aria-current="page"><span lang="en">Talks &amp; Lectures</span><span lang="ko">강연과 강의</span></a>
+        <a href="media.html"><span lang="en">Media Coverage</span><span lang="ko">언론 보도</span></a>
+      </nav>
       <div class="filters" hidden>
         <div class="years">
           <button type="button" data-year="" aria-pressed="true"><span lang="en">All years</span><span lang="ko">전체 연도</span></button>
@@ -363,17 +376,31 @@
         year = category.value = query.value = '';
         filter();
       }
-      language.addEventListener('click', () => {
-        korean = !korean;
+      function setLanguage(koreanMode) {
+        korean = koreanMode;
         document.documentElement.lang = korean ? 'ko' : 'en';
         language.textContent = korean ? 'English' : '한국어';
         language.lang = korean ? 'en' : 'ko';
+        archive.querySelector('.archive-tabs').setAttribute('aria-label', korean ? '강연 및 언론 보도' : 'Talks and media');
+        archive.querySelectorAll('.archive-tabs a, .talk-link').forEach(link => {
+          const url = new URL(link.href);
+          url.search = korean ? '?lang=ko' : '';
+          link.href = url.href;
+        });
         options.forEach((o,i) => o.text = korean ? o.dataset.ko : names[i]);
         category.setAttribute('aria-label', korean ? '유형 선택' : 'Filter by type');
         query.placeholder = korean ? '제목 또는 행사 검색' : 'Search titles and events';
         query.setAttribute('aria-label', query.placeholder);
         filter();
+      }
+      language.addEventListener('click', () => {
+        setLanguage(!korean);
+        const url = new URL(location.href);
+        if (korean) url.searchParams.set('lang','ko');
+        else url.searchParams.delete('lang');
+        history.replaceState(null, '', url);
       });
+      setLanguage(new URLSearchParams(location.search).get('lang') === 'ko');
       years.forEach(b => b.addEventListener('click', () => { year = b.dataset.year; filter(); }));
       query.addEventListener('input', filter);
       category.addEventListener('change', filter);
@@ -383,7 +410,6 @@
         const item = document.getElementById(location.hash.slice(1));
         if (item && item.closest('.entries')) { resetFilters(); item.scrollIntoView(); }
       });
-      resetFilters();
     </script>
   </main>
   <footer lang="en"><div class="wrap"><span>© Hee-Kap Ahn · POSTECH</span><a href="#top">Back to top ↑</a></div></footer>
